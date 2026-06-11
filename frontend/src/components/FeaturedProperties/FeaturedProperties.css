@@ -1,0 +1,22 @@
+.featured {
+  padding: var(--section-padding) 0;
+}
+
+.featured__header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 40px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.featured__header .section-subtitle {
+  margin-bottom: 0;
+}
+
+.featured__error {
+  color: var(--color-danger);
+  text-align: center;
+  padding: 24px;
+}

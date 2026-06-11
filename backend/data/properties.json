@@ -1,0 +1,2035 @@
+[
+  {
+    "id": "1",
+    "title": "Premium Penthouse in Adyar",
+    "description": "A stunning penthouse located in Adyar, Chennai. This premium property offers 2 bedrooms, 2 bathrooms, and 6003 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 41213481,
+    "location": "Adyar, Chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "locality": "Adyar",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 6003,
+    "garage": 3,
+    "yearBuilt": 2024,
+    "type": "Penthouse",
+    "status": "For Sale",
+    "featured": true,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Parking",
+      "Power Backup",
+      "24/7 Security",
+      "Lift",
+      "Intercom",
+      "Smart Home"
+    ],
+    "features": [
+      "Corner Unit",
+      "Modular Kitchen",
+      "Marble Flooring",
+      "Balcony",
+      "Study Room"
+    ],
+    "agentId": "2"
+  },
+  {
+    "id": "2",
+    "title": "Modern Apartment in Anna Nagar",
+    "description": "A stunning house located in Anna Nagar, Chennai. This premium property offers 6 bedrooms, 5 bathrooms, and 1870 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 137012890,
+    "location": "Anna Nagar, Chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "locality": "Anna Nagar",
+    "bedrooms": 6,
+    "bathrooms": 5,
+    "area": 1870,
+    "garage": 1,
+    "yearBuilt": 2016,
+    "type": "House",
+    "status": "For Sale",
+    "featured": true,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600047509807-ba8f8d28b08e?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Smart Home",
+      "Parking",
+      "Intercom",
+      "24/7 Security",
+      "Garden"
+    ],
+    "features": [
+      "Study Room",
+      "Park Facing",
+      "Corner Unit",
+      "Modular Kitchen"
+    ],
+    "agentId": "3"
+  },
+  {
+    "id": "3",
+    "title": "Spacious Residence in OMR",
+    "description": "A stunning studio located in OMR, Chennai. This premium property offers 1 bedrooms, 1 bathrooms, and 798 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 5533833,
+    "location": "OMR, Chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "locality": "OMR",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 798,
+    "garage": 0,
+    "yearBuilt": 2016,
+    "type": "Studio",
+    "status": "For Sale",
+    "featured": true,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600047509807-ba8f8d28b08e?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Clubhouse",
+      "Gym",
+      "Garden",
+      "Lift",
+      "Swimming Pool",
+      "Smart Home"
+    ],
+    "features": [
+      "Modular Kitchen",
+      "Marble Flooring",
+      "Park Facing"
+    ],
+    "agentId": "4"
+  },
+  {
+    "id": "4",
+    "title": "Elegant Home in ECR",
+    "description": "A stunning penthouse located in ECR, Chennai. This premium property offers 4 bedrooms, 3 bathrooms, and 5984 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 95236957,
+    "location": "ECR, Chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "locality": "ECR",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area": 5984,
+    "garage": 1,
+    "yearBuilt": 2017,
+    "type": "Penthouse",
+    "status": "For Sale",
+    "featured": true,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600047509807-ba8f8d28b08e?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1605276374101-dee2ccb7821e?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "24/7 Security",
+      "Swimming Pool",
+      "Smart Home",
+      "Intercom"
+    ],
+    "features": [
+      "Study Room",
+      "Marble Flooring",
+      "Park Facing",
+      "Vastu Compliant",
+      "Corner Unit"
+    ],
+    "agentId": "5"
+  },
+  {
+    "id": "5",
+    "title": "Contemporary Estate in T Nagar",
+    "description": "A stunning house located in T Nagar, Chennai. This premium property offers 2 bedrooms, 2 bathrooms, and 2999 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 100171886,
+    "location": "T Nagar, Chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "locality": "T Nagar",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 2999,
+    "garage": 3,
+    "yearBuilt": 2022,
+    "type": "House",
+    "status": "For Sale",
+    "featured": true,
+    "isNew": true,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1605276374101-dee2ccb7821e?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Swimming Pool",
+      "24/7 Security",
+      "Lift",
+      "Smart Home",
+      "Garden"
+    ],
+    "features": [
+      "Vastu Compliant",
+      "Corner Unit",
+      "Park Facing"
+    ],
+    "agentId": "6"
+  },
+  {
+    "id": "6",
+    "title": "Grand Condo in Velachery",
+    "description": "A stunning studio located in Velachery, Chennai. This premium property offers 1 bedrooms, 1 bathrooms, and 645 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 111368036,
+    "location": "Velachery, Chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "locality": "Velachery",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 645,
+    "garage": 0,
+    "yearBuilt": 2024,
+    "type": "Studio",
+    "status": "For Sale",
+    "featured": true,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1605276374101-dee2ccb7821e?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Clubhouse",
+      "Intercom",
+      "Gym",
+      "Smart Home",
+      "Power Backup"
+    ],
+    "features": [
+      "Balcony",
+      "Marble Flooring",
+      "Corner Unit",
+      "Servant Quarter",
+      "Study Room"
+    ],
+    "agentId": "7"
+  },
+  {
+    "id": "7",
+    "title": "Exclusive Studio in Whitefield",
+    "description": "A stunning penthouse located in Whitefield, Bangalore. This premium property offers 6 bedrooms, 6 bathrooms, and 5604 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 36548,
+    "location": "Whitefield, Bangalore",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "locality": "Whitefield",
+    "bedrooms": 6,
+    "bathrooms": 6,
+    "area": 5604,
+    "garage": 1,
+    "yearBuilt": 2020,
+    "type": "Penthouse",
+    "status": "For Rent",
+    "featured": true,
+    "isNew": false,
+    "listingType": "Rent",
+    "images": [
+      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600047509358-9dc75507daeb?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Lift",
+      "Power Backup",
+      "Garden",
+      "Intercom",
+      "Swimming Pool",
+      "Smart Home"
+    ],
+    "features": [
+      "Vastu Compliant",
+      "Marble Flooring",
+      "Balcony"
+    ],
+    "agentId": "8"
+  },
+  {
+    "id": "8",
+    "title": "Luxury Villa in Indiranagar",
+    "description": "A stunning house located in Indiranagar, Bangalore. This premium property offers 4 bedrooms, 3 bathrooms, and 2999 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 87222430,
+    "location": "Indiranagar, Bangalore",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "locality": "Indiranagar",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area": 2999,
+    "garage": 1,
+    "yearBuilt": 2018,
+    "type": "House",
+    "status": "For Sale",
+    "featured": true,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600047509358-9dc75507daeb?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Garden",
+      "Clubhouse",
+      "Smart Home",
+      "Power Backup",
+      "Intercom"
+    ],
+    "features": [
+      "Modular Kitchen",
+      "Marble Flooring",
+      "Park Facing",
+      "Corner Unit",
+      "Study Room"
+    ],
+    "agentId": "9"
+  },
+  {
+    "id": "9",
+    "title": "Premium Penthouse in Koramangala",
+    "description": "A stunning studio located in Koramangala, Bangalore. This premium property offers 1 bedrooms, 1 bathrooms, and 634 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 64624061,
+    "location": "Koramangala, Bangalore",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "locality": "Koramangala",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 634,
+    "garage": 0,
+    "yearBuilt": 2020,
+    "type": "Studio",
+    "status": "For Sale",
+    "featured": true,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600047509358-9dc75507daeb?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Intercom",
+      "Clubhouse",
+      "Gym",
+      "Lift",
+      "24/7 Security"
+    ],
+    "features": [
+      "Marble Flooring",
+      "Park Facing",
+      "Balcony",
+      "Vastu Compliant"
+    ],
+    "agentId": "10"
+  },
+  {
+    "id": "10",
+    "title": "Modern Apartment in HSR Layout",
+    "description": "A stunning penthouse located in HSR Layout, Bangalore. This premium property offers 6 bedrooms, 5 bathrooms, and 5711 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 62414264,
+    "location": "HSR Layout, Bangalore",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "locality": "HSR Layout",
+    "bedrooms": 6,
+    "bathrooms": 5,
+    "area": 5711,
+    "garage": 3,
+    "yearBuilt": 2018,
+    "type": "Penthouse",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": true,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Smart Home",
+      "Gym",
+      "Parking",
+      "Swimming Pool"
+    ],
+    "features": [
+      "Park Facing",
+      "Corner Unit",
+      "Vastu Compliant"
+    ],
+    "agentId": "11"
+  },
+  {
+    "id": "11",
+    "title": "Spacious Residence in Electronic City",
+    "description": "A stunning house located in Electronic City, Bangalore. This premium property offers 6 bedrooms, 5 bathrooms, and 3059 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 45517340,
+    "location": "Electronic City, Bangalore",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "locality": "Electronic City",
+    "bedrooms": 6,
+    "bathrooms": 5,
+    "area": 3059,
+    "garage": 1,
+    "yearBuilt": 2024,
+    "type": "House",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Parking",
+      "Power Backup",
+      "24/7 Security",
+      "Clubhouse"
+    ],
+    "features": [
+      "Servant Quarter",
+      "Corner Unit",
+      "Park Facing",
+      "Balcony",
+      "Modular Kitchen"
+    ],
+    "agentId": "12"
+  },
+  {
+    "id": "12",
+    "title": "Elegant Home in Jayanagar",
+    "description": "A stunning studio located in Jayanagar, Bangalore. This premium property offers 1 bedrooms, 1 bathrooms, and 696 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 101019892,
+    "location": "Jayanagar, Bangalore",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "locality": "Jayanagar",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 696,
+    "garage": 0,
+    "yearBuilt": 2023,
+    "type": "Studio",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600047509807-ba8f8d28b08e?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Smart Home",
+      "Power Backup",
+      "Lift",
+      "Intercom"
+    ],
+    "features": [
+      "Modular Kitchen",
+      "Servant Quarter",
+      "Vastu Compliant",
+      "Marble Flooring"
+    ],
+    "agentId": "13"
+  },
+  {
+    "id": "13",
+    "title": "Contemporary Estate in Banjara Hills",
+    "description": "A stunning penthouse located in Banjara Hills, Hyderabad. This premium property offers 6 bedrooms, 6 bathrooms, and 1978 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 12473896,
+    "location": "Banjara Hills, Hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "locality": "Banjara Hills",
+    "bedrooms": 6,
+    "bathrooms": 6,
+    "area": 1978,
+    "garage": 1,
+    "yearBuilt": 2023,
+    "type": "Penthouse",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600047509807-ba8f8d28b08e?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "24/7 Security",
+      "Garden",
+      "Smart Home",
+      "Clubhouse",
+      "Power Backup"
+    ],
+    "features": [
+      "Study Room",
+      "Balcony",
+      "Modular Kitchen",
+      "Corner Unit"
+    ],
+    "agentId": "14"
+  },
+  {
+    "id": "14",
+    "title": "Grand Condo in Jubilee Hills",
+    "description": "A stunning house located in Jubilee Hills, Hyderabad. This premium property offers 3 bedrooms, 3 bathrooms, and 4153 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 243988,
+    "location": "Jubilee Hills, Hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "locality": "Jubilee Hills",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "area": 4153,
+    "garage": 3,
+    "yearBuilt": 2022,
+    "type": "House",
+    "status": "For Rent",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Rent",
+    "images": [
+      "https://images.unsplash.com/photo-1600047509807-ba8f8d28b08e?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1605276374101-dee2ccb7821e?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "24/7 Security",
+      "Clubhouse",
+      "Intercom",
+      "Parking"
+    ],
+    "features": [
+      "Modular Kitchen",
+      "Marble Flooring",
+      "Park Facing",
+      "Vastu Compliant",
+      "Study Room"
+    ],
+    "agentId": "15"
+  },
+  {
+    "id": "15",
+    "title": "Exclusive Studio in Gachibowli",
+    "description": "A stunning studio located in Gachibowli, Hyderabad. This premium property offers 1 bedrooms, 1 bathrooms, and 621 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 54154561,
+    "location": "Gachibowli, Hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "locality": "Gachibowli",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 621,
+    "garage": 0,
+    "yearBuilt": 2015,
+    "type": "Studio",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": true,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1605276374101-dee2ccb7821e?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Lift",
+      "24/7 Security",
+      "Smart Home",
+      "Parking",
+      "Intercom"
+    ],
+    "features": [
+      "Balcony",
+      "Marble Flooring",
+      "Servant Quarter",
+      "Vastu Compliant"
+    ],
+    "agentId": "1"
+  },
+  {
+    "id": "16",
+    "title": "Luxury Villa in Hitech City",
+    "description": "A stunning penthouse located in Hitech City, Hyderabad. This premium property offers 5 bedrooms, 5 bathrooms, and 3343 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 124168780,
+    "location": "Hitech City, Hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "locality": "Hitech City",
+    "bedrooms": 5,
+    "bathrooms": 5,
+    "area": 3343,
+    "garage": 3,
+    "yearBuilt": 2016,
+    "type": "Penthouse",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1605276374101-dee2ccb7821e?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Garden",
+      "Swimming Pool",
+      "Power Backup",
+      "Gym",
+      "Smart Home"
+    ],
+    "features": [
+      "Park Facing",
+      "Corner Unit",
+      "Study Room"
+    ],
+    "agentId": "2"
+  },
+  {
+    "id": "17",
+    "title": "Premium Penthouse in Madhapur",
+    "description": "A stunning house located in Madhapur, Hyderabad. This premium property offers 6 bedrooms, 5 bathrooms, and 3566 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 144404869,
+    "location": "Madhapur, Hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "locality": "Madhapur",
+    "bedrooms": 6,
+    "bathrooms": 5,
+    "area": 3566,
+    "garage": 2,
+    "yearBuilt": 2018,
+    "type": "House",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600047509358-9dc75507daeb?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Lift",
+      "24/7 Security",
+      "Power Backup",
+      "Clubhouse"
+    ],
+    "features": [
+      "Modular Kitchen",
+      "Marble Flooring",
+      "Servant Quarter",
+      "Study Room",
+      "Balcony"
+    ],
+    "agentId": "3"
+  },
+  {
+    "id": "18",
+    "title": "Modern Apartment in Kondapur",
+    "description": "A stunning studio located in Kondapur, Hyderabad. This premium property offers 1 bedrooms, 1 bathrooms, and 680 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 62980695,
+    "location": "Kondapur, Hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "locality": "Kondapur",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 680,
+    "garage": 0,
+    "yearBuilt": 2017,
+    "type": "Studio",
+    "status": "For Sale",
+    "featured": true,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600047509358-9dc75507daeb?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Swimming Pool",
+      "Gym",
+      "Clubhouse",
+      "24/7 Security",
+      "Intercom"
+    ],
+    "features": [
+      "Balcony",
+      "Servant Quarter",
+      "Corner Unit",
+      "Marble Flooring",
+      "Study Room"
+    ],
+    "agentId": "4"
+  },
+  {
+    "id": "19",
+    "title": "Spacious Residence in Bandra",
+    "description": "A stunning penthouse located in Bandra, Mumbai. This premium property offers 2 bedrooms, 2 bathrooms, and 6040 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 63997624,
+    "location": "Bandra, Mumbai",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "locality": "Bandra",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 6040,
+    "garage": 2,
+    "yearBuilt": 2020,
+    "type": "Penthouse",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600047509358-9dc75507daeb?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Power Backup",
+      "Garden",
+      "Swimming Pool",
+      "Lift"
+    ],
+    "features": [
+      "Balcony",
+      "Corner Unit",
+      "Park Facing",
+      "Servant Quarter"
+    ],
+    "agentId": "5"
+  },
+  {
+    "id": "20",
+    "title": "Elegant Home in Juhu",
+    "description": "A stunning house located in Juhu, Mumbai. This premium property offers 3 bedrooms, 3 bathrooms, and 4558 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 67916343,
+    "location": "Juhu, Mumbai",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "locality": "Juhu",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "area": 4558,
+    "garage": 1,
+    "yearBuilt": 2019,
+    "type": "House",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": true,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Swimming Pool",
+      "Lift",
+      "Parking",
+      "Smart Home",
+      "Intercom"
+    ],
+    "features": [
+      "Modular Kitchen",
+      "Balcony",
+      "Study Room"
+    ],
+    "agentId": "6"
+  },
+  {
+    "id": "21",
+    "title": "Contemporary Estate in Worli",
+    "description": "A stunning studio located in Worli, Mumbai. This premium property offers 1 bedrooms, 1 bathrooms, and 782 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 269587,
+    "location": "Worli, Mumbai",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "locality": "Worli",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 782,
+    "garage": 0,
+    "yearBuilt": 2023,
+    "type": "Studio",
+    "status": "For Rent",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Rent",
+    "images": [
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Intercom",
+      "Clubhouse",
+      "Lift",
+      "Power Backup",
+      "Swimming Pool",
+      "Garden"
+    ],
+    "features": [
+      "Vastu Compliant",
+      "Servant Quarter",
+      "Park Facing",
+      "Study Room"
+    ],
+    "agentId": "7"
+  },
+  {
+    "id": "22",
+    "title": "Grand Condo in Andheri",
+    "description": "A stunning penthouse located in Andheri, Mumbai. This premium property offers 4 bedrooms, 3 bathrooms, and 4559 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 99894541,
+    "location": "Andheri, Mumbai",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "locality": "Andheri",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area": 4559,
+    "garage": 3,
+    "yearBuilt": 2024,
+    "type": "Penthouse",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600047509807-ba8f8d28b08e?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Swimming Pool",
+      "Clubhouse",
+      "Parking",
+      "Power Backup",
+      "Lift",
+      "Intercom"
+    ],
+    "features": [
+      "Study Room",
+      "Park Facing",
+      "Modular Kitchen",
+      "Corner Unit",
+      "Vastu Compliant"
+    ],
+    "agentId": "8"
+  },
+  {
+    "id": "23",
+    "title": "Exclusive Studio in Powai",
+    "description": "A stunning house located in Powai, Mumbai. This premium property offers 5 bedrooms, 5 bathrooms, and 6243 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 89314164,
+    "location": "Powai, Mumbai",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "locality": "Powai",
+    "bedrooms": 5,
+    "bathrooms": 5,
+    "area": 6243,
+    "garage": 1,
+    "yearBuilt": 2019,
+    "type": "House",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600047509807-ba8f8d28b08e?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Intercom",
+      "Swimming Pool",
+      "Gym",
+      "Parking",
+      "Lift"
+    ],
+    "features": [
+      "Servant Quarter",
+      "Corner Unit",
+      "Park Facing",
+      "Vastu Compliant",
+      "Study Room"
+    ],
+    "agentId": "9"
+  },
+  {
+    "id": "24",
+    "title": "Luxury Villa in Malad",
+    "description": "A stunning studio located in Malad, Mumbai. This premium property offers 1 bedrooms, 1 bathrooms, and 632 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 120382259,
+    "location": "Malad, Mumbai",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "locality": "Malad",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 632,
+    "garage": 0,
+    "yearBuilt": 2018,
+    "type": "Studio",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600047509807-ba8f8d28b08e?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1605276374101-dee2ccb7821e?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Lift",
+      "Smart Home",
+      "Garden",
+      "Intercom"
+    ],
+    "features": [
+      "Modular Kitchen",
+      "Marble Flooring",
+      "Balcony"
+    ],
+    "agentId": "10"
+  },
+  {
+    "id": "25",
+    "title": "Premium Penthouse in Koregaon Park",
+    "description": "A stunning penthouse located in Koregaon Park, Pune. This premium property offers 6 bedrooms, 6 bathrooms, and 1399 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 28861630,
+    "location": "Koregaon Park, Pune",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "locality": "Koregaon Park",
+    "bedrooms": 6,
+    "bathrooms": 6,
+    "area": 1399,
+    "garage": 2,
+    "yearBuilt": 2023,
+    "type": "Penthouse",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": true,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1605276374101-dee2ccb7821e?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "24/7 Security",
+      "Garden",
+      "Power Backup",
+      "Swimming Pool",
+      "Gym",
+      "Clubhouse"
+    ],
+    "features": [
+      "Modular Kitchen",
+      "Balcony",
+      "Vastu Compliant",
+      "Servant Quarter",
+      "Study Room"
+    ],
+    "agentId": "11"
+  },
+  {
+    "id": "26",
+    "title": "Modern Apartment in Baner",
+    "description": "A stunning house located in Baner, Pune. This premium property offers 6 bedrooms, 5 bathrooms, and 3129 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 34867277,
+    "location": "Baner, Pune",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "locality": "Baner",
+    "bedrooms": 6,
+    "bathrooms": 5,
+    "area": 3129,
+    "garage": 1,
+    "yearBuilt": 2024,
+    "type": "House",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1605276374101-dee2ccb7821e?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Swimming Pool",
+      "Intercom",
+      "Garden",
+      "Smart Home",
+      "Parking",
+      "24/7 Security"
+    ],
+    "features": [
+      "Marble Flooring",
+      "Balcony",
+      "Park Facing",
+      "Study Room",
+      "Vastu Compliant"
+    ],
+    "agentId": "12"
+  },
+  {
+    "id": "27",
+    "title": "Spacious Residence in Hinjewadi",
+    "description": "A stunning studio located in Hinjewadi, Pune. This premium property offers 1 bedrooms, 1 bathrooms, and 582 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 103458712,
+    "location": "Hinjewadi, Pune",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "locality": "Hinjewadi",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 582,
+    "garage": 0,
+    "yearBuilt": 2018,
+    "type": "Studio",
+    "status": "For Sale",
+    "featured": true,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600047509358-9dc75507daeb?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Intercom",
+      "Parking",
+      "Smart Home",
+      "Power Backup"
+    ],
+    "features": [
+      "Study Room",
+      "Modular Kitchen",
+      "Park Facing",
+      "Marble Flooring"
+    ],
+    "agentId": "13"
+  },
+  {
+    "id": "28",
+    "title": "Elegant Home in Kalyani Nagar",
+    "description": "A stunning penthouse located in Kalyani Nagar, Pune. This premium property offers 6 bedrooms, 5 bathrooms, and 4200 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 241743,
+    "location": "Kalyani Nagar, Pune",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "locality": "Kalyani Nagar",
+    "bedrooms": 6,
+    "bathrooms": 5,
+    "area": 4200,
+    "garage": 3,
+    "yearBuilt": 2021,
+    "type": "Penthouse",
+    "status": "For Rent",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Rent",
+    "images": [
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600047509358-9dc75507daeb?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Parking",
+      "Power Backup",
+      "Garden",
+      "Smart Home",
+      "24/7 Security",
+      "Clubhouse"
+    ],
+    "features": [
+      "Modular Kitchen",
+      "Marble Flooring",
+      "Balcony",
+      "Study Room",
+      "Vastu Compliant"
+    ],
+    "agentId": "14"
+  },
+  {
+    "id": "29",
+    "title": "Contemporary Estate in Wakad",
+    "description": "A stunning house located in Wakad, Pune. This premium property offers 5 bedrooms, 5 bathrooms, and 4661 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 15678883,
+    "location": "Wakad, Pune",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "locality": "Wakad",
+    "bedrooms": 5,
+    "bathrooms": 5,
+    "area": 4661,
+    "garage": 1,
+    "yearBuilt": 2015,
+    "type": "House",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600047509358-9dc75507daeb?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Parking",
+      "Power Backup",
+      "24/7 Security",
+      "Clubhouse",
+      "Smart Home"
+    ],
+    "features": [
+      "Modular Kitchen",
+      "Marble Flooring",
+      "Balcony"
+    ],
+    "agentId": "15"
+  },
+  {
+    "id": "30",
+    "title": "Grand Condo in Viman Nagar",
+    "description": "A stunning studio located in Viman Nagar, Pune. This premium property offers 1 bedrooms, 1 bathrooms, and 892 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 148639233,
+    "location": "Viman Nagar, Pune",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "locality": "Viman Nagar",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 892,
+    "garage": 0,
+    "yearBuilt": 2020,
+    "type": "Studio",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": true,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Smart Home",
+      "Clubhouse",
+      "Swimming Pool",
+      "Intercom",
+      "Lift",
+      "Parking"
+    ],
+    "features": [
+      "Vastu Compliant",
+      "Modular Kitchen",
+      "Servant Quarter",
+      "Marble Flooring"
+    ],
+    "agentId": "1"
+  },
+  {
+    "id": "31",
+    "title": "Exclusive Studio in Greater Kailash",
+    "description": "A stunning penthouse located in Greater Kailash, Delhi. This premium property offers 4 bedrooms, 3 bathrooms, and 2519 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 71435950,
+    "location": "Greater Kailash, Delhi",
+    "city": "Delhi",
+    "state": "Delhi",
+    "locality": "Greater Kailash",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area": 2519,
+    "garage": 2,
+    "yearBuilt": 2023,
+    "type": "Penthouse",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "24/7 Security",
+      "Smart Home",
+      "Intercom",
+      "Parking",
+      "Clubhouse"
+    ],
+    "features": [
+      "Corner Unit",
+      "Balcony",
+      "Marble Flooring",
+      "Vastu Compliant"
+    ],
+    "agentId": "2"
+  },
+  {
+    "id": "32",
+    "title": "Luxury Villa in Defence Colony",
+    "description": "A stunning house located in Defence Colony, Delhi. This premium property offers 5 bedrooms, 5 bathrooms, and 1991 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 141626287,
+    "location": "Defence Colony, Delhi",
+    "city": "Delhi",
+    "state": "Delhi",
+    "locality": "Defence Colony",
+    "bedrooms": 5,
+    "bathrooms": 5,
+    "area": 1991,
+    "garage": 3,
+    "yearBuilt": 2022,
+    "type": "House",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600047509807-ba8f8d28b08e?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Intercom",
+      "24/7 Security",
+      "Garden",
+      "Gym",
+      "Power Backup"
+    ],
+    "features": [
+      "Corner Unit",
+      "Study Room",
+      "Marble Flooring",
+      "Park Facing"
+    ],
+    "agentId": "3"
+  },
+  {
+    "id": "33",
+    "title": "Premium Penthouse in Vasant Kunj",
+    "description": "A stunning studio located in Vasant Kunj, Delhi. This premium property offers 1 bedrooms, 1 bathrooms, and 611 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 54416230,
+    "location": "Vasant Kunj, Delhi",
+    "city": "Delhi",
+    "state": "Delhi",
+    "locality": "Vasant Kunj",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 611,
+    "garage": 0,
+    "yearBuilt": 2018,
+    "type": "Studio",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600047509807-ba8f8d28b08e?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Smart Home",
+      "Garden",
+      "Intercom",
+      "Power Backup",
+      "Swimming Pool",
+      "Lift"
+    ],
+    "features": [
+      "Corner Unit",
+      "Servant Quarter",
+      "Vastu Compliant",
+      "Marble Flooring",
+      "Park Facing"
+    ],
+    "agentId": "4"
+  },
+  {
+    "id": "34",
+    "title": "Modern Apartment in Dwarka",
+    "description": "A stunning penthouse located in Dwarka, Delhi. This premium property offers 3 bedrooms, 3 bathrooms, and 1829 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 105967998,
+    "location": "Dwarka, Delhi",
+    "city": "Delhi",
+    "state": "Delhi",
+    "locality": "Dwarka",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "area": 1829,
+    "garage": 1,
+    "yearBuilt": 2017,
+    "type": "Penthouse",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600047509807-ba8f8d28b08e?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1605276374101-dee2ccb7821e?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Garden",
+      "Clubhouse",
+      "24/7 Security",
+      "Intercom",
+      "Smart Home"
+    ],
+    "features": [
+      "Corner Unit",
+      "Park Facing",
+      "Modular Kitchen",
+      "Balcony"
+    ],
+    "agentId": "5"
+  },
+  {
+    "id": "35",
+    "title": "Spacious Residence in Saket",
+    "description": "A stunning house located in Saket, Delhi. This premium property offers 2 bedrooms, 2 bathrooms, and 5235 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 347921,
+    "location": "Saket, Delhi",
+    "city": "Delhi",
+    "state": "Delhi",
+    "locality": "Saket",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 5235,
+    "garage": 2,
+    "yearBuilt": 2020,
+    "type": "House",
+    "status": "For Rent",
+    "featured": false,
+    "isNew": true,
+    "listingType": "Rent",
+    "images": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1605276374101-dee2ccb7821e?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Smart Home",
+      "Swimming Pool",
+      "Clubhouse",
+      "Power Backup",
+      "Gym",
+      "Intercom"
+    ],
+    "features": [
+      "Study Room",
+      "Modular Kitchen",
+      "Vastu Compliant"
+    ],
+    "agentId": "6"
+  },
+  {
+    "id": "36",
+    "title": "Elegant Home in Hauz Khas",
+    "description": "A stunning studio located in Hauz Khas, Delhi. This premium property offers 1 bedrooms, 1 bathrooms, and 752 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 143063140,
+    "location": "Hauz Khas, Delhi",
+    "city": "Delhi",
+    "state": "Delhi",
+    "locality": "Hauz Khas",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 752,
+    "garage": 0,
+    "yearBuilt": 2016,
+    "type": "Studio",
+    "status": "For Sale",
+    "featured": true,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1605276374101-dee2ccb7821e?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Parking",
+      "Lift",
+      "Smart Home",
+      "Power Backup"
+    ],
+    "features": [
+      "Corner Unit",
+      "Balcony",
+      "Marble Flooring"
+    ],
+    "agentId": "7"
+  },
+  {
+    "id": "37",
+    "title": "Contemporary Estate in DLF Phase 1",
+    "description": "A stunning penthouse located in DLF Phase 1, Gurgaon. This premium property offers 5 bedrooms, 5 bathrooms, and 3058 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 96227387,
+    "location": "DLF Phase 1, Gurgaon",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "locality": "DLF Phase 1",
+    "bedrooms": 5,
+    "bathrooms": 5,
+    "area": 3058,
+    "garage": 1,
+    "yearBuilt": 2021,
+    "type": "Penthouse",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600047509358-9dc75507daeb?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Smart Home",
+      "Garden",
+      "24/7 Security",
+      "Clubhouse",
+      "Gym",
+      "Power Backup"
+    ],
+    "features": [
+      "Vastu Compliant",
+      "Servant Quarter",
+      "Corner Unit",
+      "Study Room"
+    ],
+    "agentId": "8"
+  },
+  {
+    "id": "38",
+    "title": "Grand Condo in DLF Phase 5",
+    "description": "A stunning house located in DLF Phase 5, Gurgaon. This premium property offers 2 bedrooms, 1 bathrooms, and 4576 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 53298100,
+    "location": "DLF Phase 5, Gurgaon",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "locality": "DLF Phase 5",
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "area": 4576,
+    "garage": 1,
+    "yearBuilt": 2019,
+    "type": "House",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600047509358-9dc75507daeb?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "24/7 Security",
+      "Smart Home",
+      "Swimming Pool",
+      "Gym",
+      "Clubhouse"
+    ],
+    "features": [
+      "Marble Flooring",
+      "Modular Kitchen",
+      "Park Facing"
+    ],
+    "agentId": "9"
+  },
+  {
+    "id": "39",
+    "title": "Exclusive Studio in Sohna Road",
+    "description": "A stunning studio located in Sohna Road, Gurgaon. This premium property offers 1 bedrooms, 1 bathrooms, and 853 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 127408806,
+    "location": "Sohna Road, Gurgaon",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "locality": "Sohna Road",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 853,
+    "garage": 0,
+    "yearBuilt": 2015,
+    "type": "Studio",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600047509358-9dc75507daeb?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "24/7 Security",
+      "Swimming Pool",
+      "Parking",
+      "Intercom",
+      "Lift"
+    ],
+    "features": [
+      "Modular Kitchen",
+      "Marble Flooring",
+      "Park Facing",
+      "Vastu Compliant"
+    ],
+    "agentId": "10"
+  },
+  {
+    "id": "40",
+    "title": "Luxury Villa in Golf Course Road",
+    "description": "A stunning penthouse located in Golf Course Road, Gurgaon. This premium property offers 5 bedrooms, 5 bathrooms, and 3300 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 132651556,
+    "location": "Golf Course Road, Gurgaon",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "locality": "Golf Course Road",
+    "bedrooms": 5,
+    "bathrooms": 5,
+    "area": 3300,
+    "garage": 1,
+    "yearBuilt": 2015,
+    "type": "Penthouse",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": true,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Gym",
+      "Garden",
+      "Swimming Pool",
+      "Lift"
+    ],
+    "features": [
+      "Marble Flooring",
+      "Modular Kitchen",
+      "Servant Quarter",
+      "Corner Unit"
+    ],
+    "agentId": "11"
+  },
+  {
+    "id": "41",
+    "title": "Premium Penthouse in Sector 56",
+    "description": "A stunning house located in Sector 56, Gurgaon. This premium property offers 6 bedrooms, 6 bathrooms, and 2479 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 28655211,
+    "location": "Sector 56, Gurgaon",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "locality": "Sector 56",
+    "bedrooms": 6,
+    "bathrooms": 6,
+    "area": 2479,
+    "garage": 1,
+    "yearBuilt": 2020,
+    "type": "House",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Swimming Pool",
+      "Smart Home",
+      "24/7 Security",
+      "Garden",
+      "Lift"
+    ],
+    "features": [
+      "Modular Kitchen",
+      "Vastu Compliant",
+      "Servant Quarter",
+      "Marble Flooring",
+      "Balcony"
+    ],
+    "agentId": "12"
+  },
+  {
+    "id": "42",
+    "title": "Modern Apartment in Sector 82",
+    "description": "A stunning studio located in Sector 82, Gurgaon. This premium property offers 1 bedrooms, 1 bathrooms, and 764 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 150219,
+    "location": "Sector 82, Gurgaon",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "locality": "Sector 82",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 764,
+    "garage": 0,
+    "yearBuilt": 2019,
+    "type": "Studio",
+    "status": "For Rent",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Rent",
+    "images": [
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600047509807-ba8f8d28b08e?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Lift",
+      "Clubhouse",
+      "Smart Home",
+      "Gym",
+      "Power Backup"
+    ],
+    "features": [
+      "Study Room",
+      "Park Facing",
+      "Corner Unit",
+      "Modular Kitchen",
+      "Vastu Compliant"
+    ],
+    "agentId": "13"
+  },
+  {
+    "id": "43",
+    "title": "Spacious Residence in Sector 62",
+    "description": "A stunning penthouse located in Sector 62, Noida. This premium property offers 3 bedrooms, 2 bathrooms, and 3014 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 139480798,
+    "location": "Sector 62, Noida",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "locality": "Sector 62",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": 3014,
+    "garage": 1,
+    "yearBuilt": 2023,
+    "type": "Penthouse",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600047509807-ba8f8d28b08e?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Parking",
+      "Clubhouse",
+      "Power Backup",
+      "Lift",
+      "Garden",
+      "Gym"
+    ],
+    "features": [
+      "Modular Kitchen",
+      "Corner Unit",
+      "Vastu Compliant"
+    ],
+    "agentId": "14"
+  },
+  {
+    "id": "44",
+    "title": "Elegant Home in Sector 150",
+    "description": "A stunning house located in Sector 150, Noida. This premium property offers 5 bedrooms, 4 bathrooms, and 4308 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 113382253,
+    "location": "Sector 150, Noida",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "locality": "Sector 150",
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "area": 4308,
+    "garage": 3,
+    "yearBuilt": 2022,
+    "type": "House",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600047509807-ba8f8d28b08e?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1605276374101-dee2ccb7821e?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Parking",
+      "Swimming Pool",
+      "Garden",
+      "24/7 Security",
+      "Smart Home",
+      "Gym"
+    ],
+    "features": [
+      "Park Facing",
+      "Corner Unit",
+      "Modular Kitchen",
+      "Marble Flooring"
+    ],
+    "agentId": "15"
+  },
+  {
+    "id": "45",
+    "title": "Contemporary Estate in Greater Noida",
+    "description": "A stunning studio located in Greater Noida, Noida. This premium property offers 1 bedrooms, 1 bathrooms, and 503 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 138429863,
+    "location": "Greater Noida, Noida",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "locality": "Greater Noida",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 503,
+    "garage": 0,
+    "yearBuilt": 2020,
+    "type": "Studio",
+    "status": "For Sale",
+    "featured": true,
+    "isNew": true,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1605276374101-dee2ccb7821e?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Parking",
+      "Swimming Pool",
+      "Gym",
+      "Lift",
+      "Power Backup"
+    ],
+    "features": [
+      "Modular Kitchen",
+      "Marble Flooring",
+      "Balcony",
+      "Study Room"
+    ],
+    "agentId": "1"
+  },
+  {
+    "id": "46",
+    "title": "Grand Condo in Sector 76",
+    "description": "A stunning penthouse located in Sector 76, Noida. This premium property offers 6 bedrooms, 6 bathrooms, and 3828 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 118742117,
+    "location": "Sector 76, Noida",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "locality": "Sector 76",
+    "bedrooms": 6,
+    "bathrooms": 6,
+    "area": 3828,
+    "garage": 2,
+    "yearBuilt": 2018,
+    "type": "Penthouse",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1605276374101-dee2ccb7821e?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Power Backup",
+      "24/7 Security",
+      "Clubhouse",
+      "Gym",
+      "Intercom",
+      "Lift"
+    ],
+    "features": [
+      "Balcony",
+      "Corner Unit",
+      "Modular Kitchen",
+      "Park Facing",
+      "Vastu Compliant"
+    ],
+    "agentId": "2"
+  },
+  {
+    "id": "47",
+    "title": "Exclusive Studio in Sector 18",
+    "description": "A stunning house located in Sector 18, Noida. This premium property offers 4 bedrooms, 4 bathrooms, and 2060 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 140859674,
+    "location": "Sector 18, Noida",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "locality": "Sector 18",
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "area": 2060,
+    "garage": 3,
+    "yearBuilt": 2020,
+    "type": "House",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600047509358-9dc75507daeb?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Garden",
+      "Swimming Pool",
+      "Smart Home",
+      "Gym",
+      "Clubhouse"
+    ],
+    "features": [
+      "Corner Unit",
+      "Modular Kitchen",
+      "Study Room"
+    ],
+    "agentId": "3"
+  },
+  {
+    "id": "48",
+    "title": "Luxury Villa in Sector 137",
+    "description": "A stunning studio located in Sector 137, Noida. This premium property offers 1 bedrooms, 1 bathrooms, and 873 sq ft of luxurious living space with world-class amenities and excellent connectivity.",
+    "price": 42234729,
+    "location": "Sector 137, Noida",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "locality": "Sector 137",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 873,
+    "garage": 0,
+    "yearBuilt": 2016,
+    "type": "Studio",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600047509358-9dc75507daeb?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Swimming Pool",
+      "Power Backup",
+      "Parking",
+      "Smart Home",
+      "Intercom",
+      "Gym"
+    ],
+    "features": [
+      "Balcony",
+      "Vastu Compliant",
+      "Corner Unit",
+      "Study Room"
+    ],
+    "agentId": "4"
+  },
+  {
+    "id": "49",
+    "title": "Signature Villa in Adyar",
+    "description": "An exceptional villa in Adyar, Chennai offering premium finishes, excellent connectivity, and luxury amenities.",
+    "price": 78141,
+    "location": "Adyar, Chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "locality": "Adyar",
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "area": 1737,
+    "garage": 1,
+    "yearBuilt": 2019,
+    "type": "Villa",
+    "status": "For Rent",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Rent",
+    "images": [
+      "https://images.unsplash.com/photo-1600047509358-9dc75507daeb?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Smart Home",
+      "24/7 Security",
+      "Intercom",
+      "Lift",
+      "Gym"
+    ],
+    "features": [
+      "Corner Unit",
+      "Park Facing",
+      "Study Room",
+      "Balcony"
+    ],
+    "agentId": "5"
+  },
+  {
+    "id": "50",
+    "title": "Signature Penthouse in Whitefield",
+    "description": "An exceptional penthouse in Whitefield, Bangalore offering premium finishes, excellent connectivity, and luxury amenities.",
+    "price": 43803130,
+    "location": "Whitefield, Bangalore",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "locality": "Whitefield",
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "area": 2156,
+    "garage": 2,
+    "yearBuilt": 2018,
+    "type": "Penthouse",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "24/7 Security",
+      "Garden",
+      "Parking",
+      "Gym",
+      "Swimming Pool"
+    ],
+    "features": [
+      "Study Room",
+      "Balcony",
+      "Marble Flooring",
+      "Vastu Compliant"
+    ],
+    "agentId": "6"
+  },
+  {
+    "id": "51",
+    "title": "Signature Apartment in Banjara Hills",
+    "description": "An exceptional apartment in Banjara Hills, Hyderabad offering premium finishes, excellent connectivity, and luxury amenities.",
+    "price": 18750889,
+    "location": "Banjara Hills, Hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "locality": "Banjara Hills",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area": 2871,
+    "garage": 2,
+    "yearBuilt": 2019,
+    "type": "Apartment",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": false,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Parking",
+      "Lift",
+      "Swimming Pool",
+      "Clubhouse",
+      "Garden"
+    ],
+    "features": [
+      "Corner Unit",
+      "Modular Kitchen",
+      "Marble Flooring",
+      "Study Room"
+    ],
+    "agentId": "7"
+  },
+  {
+    "id": "52",
+    "title": "Signature House in Bandra",
+    "description": "An exceptional house in Bandra, Mumbai offering premium finishes, excellent connectivity, and luxury amenities.",
+    "price": 40024712,
+    "location": "Bandra, Mumbai",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "locality": "Bandra",
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "area": 2209,
+    "garage": 1,
+    "yearBuilt": 2019,
+    "type": "House",
+    "status": "For Sale",
+    "featured": false,
+    "isNew": true,
+    "listingType": "Buy",
+    "images": [
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&h=800&fit=crop"
+    ],
+    "amenities": [
+      "Gym",
+      "Swimming Pool",
+      "Power Backup",
+      "24/7 Security",
+      "Intercom"
+    ],
+    "features": [
+      "Modular Kitchen",
+      "Study Room",
+      "Servant Quarter",
+      "Marble Flooring"
+    ],
+    "agentId": "8"
+  }
+]

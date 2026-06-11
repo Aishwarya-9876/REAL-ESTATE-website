@@ -1,0 +1,24 @@
+.properties-page {
+  padding: calc(var(--navbar-height) + 40px) 0 var(--section-padding);
+}
+
+.properties-page__header {
+  margin-bottom: 32px;
+}
+
+.properties-page__count {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  margin-bottom: 24px;
+}
+
+.properties-page__error {
+  padding: 24px;
+  margin-bottom: 24px;
+  text-align: center;
+  color: var(--color-danger);
+}
+
+.properties-page__error .btn {
+  margin-top: 16px;
+}

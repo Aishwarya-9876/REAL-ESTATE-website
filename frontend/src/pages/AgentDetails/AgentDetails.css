@@ -1,0 +1,142 @@
+.agent-details {
+  padding: calc(var(--navbar-height) + 40px) 0 var(--section-padding);
+}
+
+.agent-details__profile {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 40px;
+  padding: 32px;
+  margin-bottom: 60px;
+}
+
+.agent-details__image {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  height: 380px;
+}
+
+.agent-details__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.agent-details__info h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.agent-details__title {
+  color: var(--color-accent);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.agent-details__specialty {
+  color: var(--color-text-secondary);
+  margin-bottom: 16px;
+}
+
+.agent-details__bio {
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.agent-details__stats {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 24px;
+  padding: 20px 0;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.agent-details__stats div {
+  text-align: center;
+}
+
+.agent-details__stats svg {
+  color: var(--color-accent);
+  font-size: 1.2rem;
+  margin-bottom: 4px;
+}
+
+.agent-details__stats strong {
+  display: block;
+  font-size: 1.25rem;
+}
+
+.agent-details__stats span {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.agent-details__contact {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.agent-details__contact span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+}
+
+.agent-details__contact svg {
+  color: var(--color-accent);
+}
+
+.agent-details__social {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.agent-details__social a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--color-premium-gray);
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-secondary);
+  transition: all var(--transition-fast);
+}
+
+.agent-details__social a:hover {
+  background: var(--color-accent);
+  color: white;
+}
+
+.agent-details__listings {
+  margin-top: 20px;
+}
+
+.agent-details__not-found {
+  text-align: center;
+  padding: 120px 20px;
+}
+
+@media (max-width: 768px) {
+  .agent-details__profile {
+    grid-template-columns: 1fr;
+  }
+
+  .agent-details__image {
+    height: 300px;
+  }
+
+  .agent-details__stats {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}

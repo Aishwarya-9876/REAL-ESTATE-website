@@ -1,0 +1,38 @@
+.agents-page {
+  padding: calc(var(--navbar-height) + 40px) 0 var(--section-padding);
+}
+
+.agents-page__header {
+  margin-bottom: 48px;
+}
+
+.agents-page__error {
+  padding: 24px;
+  margin-bottom: 24px;
+  text-align: center;
+  color: var(--color-danger);
+}
+
+.agents-page__error .btn {
+  margin-top: 16px;
+}
+
+.agents-page__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+@media (max-width: 900px) {
+  .agents-page__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .agents-page__grid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}

@@ -1,0 +1,287 @@
+[
+  {
+    "id": "1",
+    "name": "Arjun Mehta",
+    "title": "Senior Luxury Agent",
+    "specialty": "Premium Villas & Penthouses",
+    "experience": 14,
+    "phone": "+91 76 6786 7712",
+    "email": "arjun.mehta@estatehub.in",
+    "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=400&fit=crop&crop=face",
+    "bio": "Arjun Mehta is a trusted luxury real estate professional based in Mumbai with 14+ years of experience specializing in premium villas & penthouses.",
+    "propertiesSold": 178,
+    "rating": 4.7,
+    "city": "Mumbai",
+    "social": {
+      "linkedin": "#",
+      "twitter": "#",
+      "instagram": "#"
+    }
+  },
+  {
+    "id": "2",
+    "name": "Priya Sharma",
+    "title": "Premium Property Consultant",
+    "specialty": "Urban Apartments & Lofts",
+    "experience": 10,
+    "phone": "+91 88 3813 1668",
+    "email": "priya.sharma@estatehub.in",
+    "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop&crop=face",
+    "bio": "Priya Sharma is a trusted luxury real estate professional based in Bangalore with 10+ years of experience specializing in urban apartments & lofts.",
+    "propertiesSold": 83,
+    "rating": 4.8,
+    "city": "Bangalore",
+    "social": {
+      "linkedin": "#",
+      "twitter": "#",
+      "instagram": "#"
+    }
+  },
+  {
+    "id": "3",
+    "name": "Rahul Reddy",
+    "title": "International Real Estate Expert",
+    "specialty": "Gated Communities & Estates",
+    "experience": 16,
+    "phone": "+91 81 3527 8248",
+    "email": "rahul.reddy@estatehub.in",
+    "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face",
+    "bio": "Rahul Reddy is a trusted luxury real estate professional based in Hyderabad with 16+ years of experience specializing in gated communities & estates.",
+    "propertiesSold": 157,
+    "rating": 5,
+    "city": "Hyderabad",
+    "social": {
+      "linkedin": "#",
+      "twitter": "#",
+      "instagram": "#"
+    }
+  },
+  {
+    "id": "4",
+    "name": "Ananya Iyer",
+    "title": "Luxury Home Specialist",
+    "specialty": "Smart Homes & Modern Architecture",
+    "experience": 8,
+    "phone": "+91 84 1906 6055",
+    "email": "ananya.iyer@estatehub.in",
+    "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop&crop=face",
+    "bio": "Ananya Iyer is a trusted luxury real estate professional based in Chennai with 8+ years of experience specializing in smart homes & modern architecture.",
+    "propertiesSold": 191,
+    "rating": 4.8,
+    "city": "Chennai",
+    "social": {
+      "linkedin": "#",
+      "twitter": "#",
+      "instagram": "#"
+    }
+  },
+  {
+    "id": "5",
+    "name": "Vikram Singh",
+    "title": "Executive Property Advisor",
+    "specialty": "Commercial & Investment Properties",
+    "experience": 18,
+    "phone": "+91 99 3368 5151",
+    "email": "vikram.singh@estatehub.in",
+    "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&h=400&fit=crop&crop=face",
+    "bio": "Vikram Singh is a trusted luxury real estate professional based in Delhi with 18+ years of experience specializing in commercial & investment properties.",
+    "propertiesSold": 197,
+    "rating": 4.8,
+    "city": "Delhi",
+    "social": {
+      "linkedin": "#",
+      "twitter": "#",
+      "instagram": "#"
+    }
+  },
+  {
+    "id": "6",
+    "name": "Kavya Nair",
+    "title": "Boutique Estate Agent",
+    "specialty": "Heritage & Luxury Residences",
+    "experience": 11,
+    "phone": "+91 83 9201 3046",
+    "email": "kavya.nair@estatehub.in",
+    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop&crop=face",
+    "bio": "Kavya Nair is a trusted luxury real estate professional based in Pune with 11+ years of experience specializing in heritage & luxury residences.",
+    "propertiesSold": 233,
+    "rating": 4.6,
+    "city": "Pune",
+    "social": {
+      "linkedin": "#",
+      "twitter": "#",
+      "instagram": "#"
+    }
+  },
+  {
+    "id": "7",
+    "name": "Rohan Kapoor",
+    "title": "Senior Sales Director",
+    "specialty": "High-Rise Luxury Apartments",
+    "experience": 13,
+    "phone": "+91 88 2473 1120",
+    "email": "rohan.kapoor@estatehub.in",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+    "bio": "Rohan Kapoor is a trusted luxury real estate professional based in Gurgaon with 13+ years of experience specializing in high-rise luxury apartments.",
+    "propertiesSold": 104,
+    "rating": 4.6,
+    "city": "Gurgaon",
+    "social": {
+      "linkedin": "#",
+      "twitter": "#",
+      "instagram": "#"
+    }
+  },
+  {
+    "id": "8",
+    "name": "Sneha Gupta",
+    "title": "Residential Specialist",
+    "specialty": "Family Homes & Villas",
+    "experience": 9,
+    "phone": "+91 88 6959 1349",
+    "email": "sneha.gupta@estatehub.in",
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop&crop=face",
+    "bio": "Sneha Gupta is a trusted luxury real estate professional based in Noida with 9+ years of experience specializing in family homes & villas.",
+    "propertiesSold": 261,
+    "rating": 4.6,
+    "city": "Noida",
+    "social": {
+      "linkedin": "#",
+      "twitter": "#",
+      "instagram": "#"
+    }
+  },
+  {
+    "id": "9",
+    "name": "Aditya Joshi",
+    "title": "Waterfront Property Expert",
+    "specialty": "Sea-Facing & Lake View Homes",
+    "experience": 12,
+    "phone": "+91 91 1219 8763",
+    "email": "aditya.joshi@estatehub.in",
+    "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=400&fit=crop&crop=face",
+    "bio": "Aditya Joshi is a trusted luxury real estate professional based in Chennai with 12+ years of experience specializing in sea-facing & lake view homes.",
+    "propertiesSold": 169,
+    "rating": 4.7,
+    "city": "Chennai",
+    "social": {
+      "linkedin": "#",
+      "twitter": "#",
+      "instagram": "#"
+    }
+  },
+  {
+    "id": "10",
+    "name": "Meera Krishnan",
+    "title": "Luxury Rental Consultant",
+    "specialty": "Premium Rental Properties",
+    "experience": 7,
+    "phone": "+91 75 2547 5663",
+    "email": "meera.krishnan@estatehub.in",
+    "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop&crop=face",
+    "bio": "Meera Krishnan is a trusted luxury real estate professional based in Bangalore with 7+ years of experience specializing in premium rental properties.",
+    "propertiesSold": 102,
+    "rating": 4.8,
+    "city": "Bangalore",
+    "social": {
+      "linkedin": "#",
+      "twitter": "#",
+      "instagram": "#"
+    }
+  },
+  {
+    "id": "11",
+    "name": "Karthik Menon",
+    "title": "Plot & Land Specialist",
+    "specialty": "Luxury Plots & Farmhouses",
+    "experience": 15,
+    "phone": "+91 76 9301 9286",
+    "email": "karthik.menon@estatehub.in",
+    "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face",
+    "bio": "Karthik Menon is a trusted luxury real estate professional based in Hyderabad with 15+ years of experience specializing in luxury plots & farmhouses.",
+    "propertiesSold": 200,
+    "rating": 4.5,
+    "city": "Hyderabad",
+    "social": {
+      "linkedin": "#",
+      "twitter": "#",
+      "instagram": "#"
+    }
+  },
+  {
+    "id": "12",
+    "name": "Divya Malhotra",
+    "title": "NRI Property Advisor",
+    "specialty": "NRI Investment Properties",
+    "experience": 10,
+    "phone": "+91 76 8425 5743",
+    "email": "divya.malhotra@estatehub.in",
+    "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop&crop=face",
+    "bio": "Divya Malhotra is a trusted luxury real estate professional based in Mumbai with 10+ years of experience specializing in nri investment properties.",
+    "propertiesSold": 81,
+    "rating": 4.8,
+    "city": "Mumbai",
+    "social": {
+      "linkedin": "#",
+      "twitter": "#",
+      "instagram": "#"
+    }
+  },
+  {
+    "id": "13",
+    "name": "Sanjay Verma",
+    "title": "Commercial Real Estate Agent",
+    "specialty": "Office Spaces & Retail",
+    "experience": 17,
+    "phone": "+91 97 5313 9341",
+    "email": "sanjay.verma@estatehub.in",
+    "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&h=400&fit=crop&crop=face",
+    "bio": "Sanjay Verma is a trusted luxury real estate professional based in Delhi with 17+ years of experience specializing in office spaces & retail.",
+    "propertiesSold": 278,
+    "rating": 4.5,
+    "city": "Delhi",
+    "social": {
+      "linkedin": "#",
+      "twitter": "#",
+      "instagram": "#"
+    }
+  },
+  {
+    "id": "14",
+    "name": "Lakshmi Rao",
+    "title": "Eco-Luxury Specialist",
+    "specialty": "Sustainable Luxury Homes",
+    "experience": 6,
+    "phone": "+91 85 2429 2801",
+    "email": "lakshmi.rao@estatehub.in",
+    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop&crop=face",
+    "bio": "Lakshmi Rao is a trusted luxury real estate professional based in Pune with 6+ years of experience specializing in sustainable luxury homes.",
+    "propertiesSold": 235,
+    "rating": 5,
+    "city": "Pune",
+    "social": {
+      "linkedin": "#",
+      "twitter": "#",
+      "instagram": "#"
+    }
+  },
+  {
+    "id": "15",
+    "name": "Imran Khan",
+    "title": "Premium Condo Advisor",
+    "specialty": "Branded Residences",
+    "experience": 11,
+    "phone": "+91 80 4329 9613",
+    "email": "imran.khan@estatehub.in",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+    "bio": "Imran Khan is a trusted luxury real estate professional based in Gurgaon with 11+ years of experience specializing in branded residences.",
+    "propertiesSold": 111,
+    "rating": 4.6,
+    "city": "Gurgaon",
+    "social": {
+      "linkedin": "#",
+      "twitter": "#",
+      "instagram": "#"
+    }
+  }
+]
